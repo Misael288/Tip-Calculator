@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppPropinas.MainPage">
+
+    <StackLayout>
+
+        <Border>
+            <Grid Margin="16"
+                 RowSpacing="10"
+                  >
+
+                <Grid.RowDefinitions 
+                   >
+                    <RowDefinition  />
+                    <RowDefinition/>
+                    <RowDefinition/>
+
+
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions
+                    VerticalOptions="FillAndExpand">
+                    <ColumnDefinition 
+                        Width="*"
+                        />
+                    <ColumnDefinition
+                        Width="*"/>
+                    
+
+                </Grid.ColumnDefinitions>
+
+                <Label Text="Importe del consumo"
+                       HorizontalOptions="End"/>
+                <Entry  
+                    Grid.Column="1"
+                    
+                    x:Name="EntryImporteConsumo"
+                    />
+
+                <Label 
+                        Grid.Row="1"
+                       Text="# de Personas"
+                     HorizontalOptions="End"
+                    />
+                <Entry Grid.Row="1"
+                       Grid.Column="1"
+                       x:Name="EntryNumeroPersonas"
+                       />
+                <Label 
+                    Grid.Row="2"
+                   
+                    Text="% de Propina"
+                     HorizontalOptions="End"/>
+
+                <Entry 
+                    Grid.Column="1"
+                    Grid.Row="2"
+                   
+                    x:Name="EntryPorcetajePropinas"/>
+
+
+
+            </Grid>
+                
+            
+        </Border>
+
+        <HorizontalStackLayout HorizontalOptions="Center"
+                               VerticalOptions="Center">
+
+        <Button 
+            HorizontalOptions="Center"
+            Margin="34"
+            Text="Calcular"
+                x:Name="BottonCalcular" 
+                Clicked="BottonCalcular_Clicked"
+            />
+
+
+        <Button 
+             HorizontalOptions="Center"
+               Margin="34"
+            Text="Limpiar"
+            x:Name="BotonLimpiar"
+            Clicked="BotonLimpiar_Clicked"/>
+       
+        </HorizontalStackLayout>
+
+
+        <Border>
+
+            <Grid Margin="16"
+                  RowSpacing="10"
+                  ColumnSpacing="300">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+
+                <Label Text="Importe de la propina:"/>
+               
+                
+                <Label Grid.Column="1"
+                    
+                    x:Name="LabelImportePropina"
+                    Text="LabelImportePropina"/>
+                <Label 
+                    Grid.Row="1"
+                   
+                    Text="Propina por persona"/>
+
+
+                <Label 
+                    Grid.Column="1"
+                     Grid.Row="1"
+                     x:Name="LabelPropinaPersona"
+                      Text="LabelPersonaPropina"/>
+               
+                <Label Grid.Row="3"
+                        Text="Importe total:"/>
+
+                <Label Grid.Row="3"
+                       Grid.Column="1"
+                       Text="LabelImporte total"
+                       x:Name="LabelTotal"/>
+
+                <Label Grid.Row="2"
+                       Text="Importe total por persona"/>
+                <Label Grid.Row="2"
+                       Grid.Column="1"
+                       
+                      Text="LabelTotalPropinaPersona"
+                      x:Name="LabelTotalPropinaPersona"/>
+
+
+
+            </Grid>
+
+        </Border>
+
+
+    </StackLayout>
+
+    
+
+
+</ContentPage>
