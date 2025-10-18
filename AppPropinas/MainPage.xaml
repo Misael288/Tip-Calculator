@@ -33,6 +33,7 @@
                 <Label Text="Importe del consumo"
                        HorizontalOptions="End"/>
                 <Entry  
+                    Text="{Binding Path=ImporteConsumo}"
                     Grid.Column="1"
                     
                     x:Name="EntryImporteConsumo"
@@ -45,7 +46,10 @@
                     />
                 <Entry Grid.Row="1"
                        Grid.Column="1"
+                       Text="{Binding Path=NumeroDePersonas}"
+                       
                        x:Name="EntryNumeroPersonas"
+                       
                        />
                 <Label 
                     Grid.Row="2"
@@ -56,7 +60,7 @@
                 <Entry 
                     Grid.Column="1"
                     Grid.Row="2"
-                   
+                    Text="{Binding Path=PorcentajeDePropinas}"
                     x:Name="EntryPorcetajePropinas"/>
 
 
@@ -112,7 +116,7 @@
                 <Label Grid.Column="1"
                     
                     x:Name="LabelImportePropina"
-                    Text="LabelImportePropina"/>
+                    Text="{Binding Path=ImporteDePropina, StringFormat='{}{0:C}'}"/>
                 <Label 
                     Grid.Row="1"
                    
@@ -123,22 +127,22 @@
                     Grid.Column="1"
                      Grid.Row="1"
                      x:Name="LabelPropinaPersona"
-                      Text="LabelPersonaPropina"/>
-               
+                     Text="{Binding Path=PropinaPorPersona, StringFormat='{}{0:C}'}"/>
+
                 <Label Grid.Row="3"
                         Text="Importe total:"/>
 
-                <Label Grid.Row="3"
+                <Label Grid.Row="2"
                        Grid.Column="1"
-                       Text="LabelImporte total"
+                       Text="{Binding Path=TotalPorPersona, StringFormat='{}{0:C}'}"
                        x:Name="LabelTotal"/>
 
                 <Label Grid.Row="2"
                        Text="Importe total por persona"/>
-                <Label Grid.Row="2"
+                <Label Grid.Row="3"
                        Grid.Column="1"
                        
-                      Text="LabelTotalPropinaPersona"
+                      Text="{Binding Path=TotalDelConsumo, StringFormat='{}{0:C}'}"
                       x:Name="LabelTotalPropinaPersona"/>
 
 
