@@ -12,7 +12,8 @@
 
                 <Grid.RowDefinitions 
                    >
-                    <RowDefinition  />
+                    <RowDefinition/>
+                    <RowDefinition/>
                     <RowDefinition/>
                     <RowDefinition/>
 
@@ -20,12 +21,14 @@
                 </Grid.RowDefinitions>
 
                 <Grid.ColumnDefinitions
-                    VerticalOptions="FillAndExpand">
+                    VerticalOptions="FillAndExpand"
+                    VerticalOption="*">
+                    
                     <ColumnDefinition 
                         Width="*"
                         />
                     <ColumnDefinition
-                        Width="*"/>
+                      />
                     
 
                 </Grid.ColumnDefinitions>
@@ -33,7 +36,7 @@
                 <Label Text="Importe del consumo"
                        HorizontalOptions="End"/>
                 <Entry  
-                    Text="{Binding Path=ImporteConsumo}"
+                    Text="{Binding Path=ImporteDelConsumo}"
                     Grid.Column="1"
                     
                     x:Name="EntryImporteConsumo"
@@ -51,6 +54,9 @@
                        x:Name="EntryNumeroPersonas"
                        
                        />
+                
+                
+                
                 <Label 
                     Grid.Row="2"
                    
@@ -60,8 +66,12 @@
                 <Entry 
                     Grid.Column="1"
                     Grid.Row="2"
-                    Text="{Binding Path=PorcentajeDePropinas}"
-                    x:Name="EntryPorcetajePropinas"/>
+                    Text="{Binding Path=PorcentajeDePropina}"
+                    x:Name="EntryPorcetajePropinas"
+                    
+                    />
+
+                
 
 
 
@@ -78,7 +88,7 @@
             Margin="34"
             Text="Calcular"
                 x:Name="BottonCalcular" 
-                Clicked="BottonCalcular_Clicked"
+               Command="{Binding Path= CalcularCommand}"
             />
 
 
@@ -87,7 +97,8 @@
                Margin="34"
             Text="Limpiar"
             x:Name="BotonLimpiar"
-            Clicked="BotonLimpiar_Clicked"/>
+           
+            Command="{Binding Path=LimpiarCommand}"/>
        
         </HorizontalStackLayout>
 
